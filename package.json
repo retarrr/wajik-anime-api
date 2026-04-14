@@ -5,6 +5,8 @@
   "main": "dist/index.js",
   "type": "module",
   "scripts": {
+    "build": "npm install",
+    "start": "node api/index.js",
     "dev": "tsx watch -r tsconfig-paths/register src/index.ts",
     "build": "rimraf dist && tsc && tsc-alias",
     "start": "node dist/index.js"
